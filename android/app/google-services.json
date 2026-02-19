@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "155497374265",
+    "project_id": "vtalk-26b07",
+    "storage_bucket": "vtalk-26b07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155497374265:android:2bb1647f4eb705b0d2a3e8",
+        "android_client_info": {
+          "package_name": "com.example.vtalk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtSwWuIsFsZmYNukscEIFEx63Zbin6VKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
