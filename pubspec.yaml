@@ -18,6 +18,8 @@ dependencies:
 
   # Permission handling
   permission_handler: ^11.0.1
+  google_fonts: ^8.0.2
+  flutter_animate: ^4.5.2
 
 dev_dependencies:
   flutter_test:

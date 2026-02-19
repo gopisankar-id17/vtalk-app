@@ -17,9 +17,8 @@ dependencies {
 android {
     namespace = "com.example.vtalk"
 
-    // FIXED: Hard-code 35 instead of flutter.compileSdkVersion (which defaults to 31).
-    // flutter_webrtc requires compileSdk >= 33; 35 is required by path_provider_android.
-    compileSdk = 35
+    // flutter_webrtc requires compileSdk >= 36.
+    compileSdk = 36
 
     ndkVersion = "27.0.12077973"
 
@@ -36,10 +35,11 @@ android {
         applicationId = "com.example.vtalk"
 
         // flutter_webrtc requires minSdk >= 21; 23 is fine and already set.
-        minSdk = 23
+        minSdk = flutter.minSdkVersion
 
-        // FIXED: Hard-code 35 to match compileSdk above.
-        targetSdk = 35
+        // Match compileSdk
+        targetSdk = 36
+
 
         versionCode = flutter.versionCode
         versionName = flutter.versionName
